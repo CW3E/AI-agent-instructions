@@ -4,7 +4,7 @@ Use this guide when designing, generating, reviewing, or modifying products inte
 
 ## Coordinate early
 
-Ask the project owner to contact **cw3-help** as early as possible, ideally before choosing an architecture or building a substantial prototype. Early coordination helps avoid rework for hosting, security, accessibility, data delivery, and WordPress integration. The agent should identify what needs to be discussed; do not send a message on the user's behalf unless asked.
+Ask the project owner to contact **cw3e-help-g@ucsd.edu** or the **cw3e-help** Slack channel as early as possible, ideally before choosing an architecture or building a substantial prototype. Early coordination helps avoid rework for hosting, security, accessibility, data delivery, and WordPress integration. The agent should identify what needs to be discussed; do not send a message on the user's behalf unless asked.
 
 Share the product's purpose, intended audience, proposed interactions, source system (AWARE, merced, or both), example output or a small prototype, data volume and update frequency, external dependencies, and expected maintainer. Confirm the publication approach and destination with the support team.
 
@@ -16,7 +16,7 @@ Do not invent CW3E naming rules, filesystem paths, public URLs, transfer mechani
 
 Use the existing CW3E image publication workflow when it meets the product's needs.
 
-- Follow the established image filename and directory naming standard. Obtain the current standard and a representative existing product from cw3-help; do not create a competing convention or infer the complete standard from a few filenames.
+- Follow [CW3E product naming and organization](CW3E_PRODUCT_NAMING_STANDARD.md), based on the linked operational standard. Use the prescribed directory layout, filename fields, versions, and metadata. Confirm unresolved details with the support team; do not create a competing convention.
 - Coordinate delivery from **AWARE and/or merced**, covering both systems when the workflow uses both. The support team will arrange or confirm how generated products reach the correct website location.
 - Confirm required product identifiers, model/cycle and valid-time conventions, update cadence, and retention before finalizing output names.
 - Provide appropriate image descriptions and any longer explanation needed to communicate the scientific information accessibly.
@@ -32,7 +32,7 @@ Deliver:
 - Data files, preferably JSON, served from an agreed public folder, with separate files for different dates or cycles as appropriate.
 - A small standalone preview page may wrap the same fragment for local development; keep the WordPress fragment clearly identified.
 
-The deployed result should run as static files without a development server, runtime package installation, server-side rendering, or a new backend service. Build tools may be used during development if needed; include reproducible build instructions and the deployable output. If the requirements cannot fit this approach, explain why and discuss alternatives with cw3-help before committing to another architecture.
+The deployed result should run as static files without a development server, runtime package installation, server-side rendering, or a new backend service. Build tools may be used during development if needed; include reproducible build instructions and the deployable output. If the requirements cannot fit this approach, explain why and discuss alternatives with cw3e-help-g@ucsd.edu or the cw3e-help Slack channel before committing to another architecture.
 
 ## Make WordPress integration straightforward
 
@@ -84,9 +84,11 @@ Provide the HTML fragment, CSS, JavaScript, required local assets and licenses, 
 - Dependencies and remaining external requests.
 - Functional and accessibility checks, known limitations, and the person responsible for ongoing code and data maintenance.
 
-Arrange review with cw3-help before public release.
+Arrange review with cw3e-help-g@ucsd.edu or the cw3e-help Slack channel before public release.
 
 ## References
+
+- [CW3E product naming and organization](CW3E_PRODUCT_NAMING_STANDARD.md)
 
 Local publication requirements above were supplied by the CW3E site administrator on December 1, 2026. Current administrator instructions take precedence.
 
