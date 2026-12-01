@@ -9,6 +9,8 @@ These guides provide the environment details and local conventions an assistant 
 | Guide | Scope |
 | --- | --- |
 | [Coding for AWARE](AWARE_GENAI_CODING_GUIDANCE.md) | AWARE environment, Slurm resources and seasonal reservations, BeeGFS storage, node-local scratch, concurrency, I/O, and development workflows. |
+| [Developing for the CW3E website](CW3E_WEBSITE_GUIDANCE.md) | Static-image publication, WordPress-ready interactive pages, local dependencies, public JSON data, accessibility, and early support coordination. |
+| [Product naming and organization](CW3E_PRODUCT_NAMING_STANDARD.md) | Website product directories, filenames, software/run versions, metadata, and discrepancies to confirm in the source standard. |
 
 ## Using a guide
 
